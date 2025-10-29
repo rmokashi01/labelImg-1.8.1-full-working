@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string id="open">Open</string>
+    <string id="openDir">Open Dir</string>
+    <string id="next">Next</string>
+    <string id="prev">Prev</string>
+    <string id="verifyImg">Verify Image</string>
+    <string id="save">Save</string>
+    <string id="saveAs">Save As</string>
+    <string id="close">Close</string>
+    <string id="createRectBox">Create RectBox</string>
+    <string id="deleteRectBox">Delete RectBox</string>
+    <string id="duplicateRectBox">Duplicate RectBox</string>
+    <string id="editLabel">Edit Label</string>
+    <string id="shapeLineColor">Shape Line Color</string>
+    <string id="shapeFillColor">Shape Fill Color</string>
+    <string id="fileList">File List</string>
+    <string id="advancedMode">Advanced Mode</string>
+    <string id="lightTheme">Light Theme</string>
+    <string id="darkTheme">Dark Theme</string>
+    <string id="useDefaultLabel">Use default label</string>
+    <string id="zoomIn">Zoom In</string>
+    <string id="zoomOut">Zoom Out</string>
+    <string id="zoomFitWin">Zoom Fit Window</string>
+    <string id="zoomFitWidth">Zoom Fit Width</string>
+    <string id="editPolygon">Edit Polygon</string>
+    <string id="createPolygon">Create Polygon</string>
+    <string id="editShape">Edit Shape</string>
+    <string id="deleteShape">Delete Shape</string>
+    <string id="duplicateShape">Duplicate Shape</string>
+    <string id="fileSave">File Save</string>
+    <string id="fileSaveAs">File Save As</string>
+    <string id="settings">Settings</string>
+    <string id="exit">Exit</string>
+    <string id="help">Help</string>
+    <string id="about">About</string>
+    <string id="cancel">Cancel</string>
+    <string id="ok">OK</string>
+</resources>
